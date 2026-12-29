@@ -1,9 +1,3 @@
----
-Stage lighting and light stands
----
-
-# 💡 Lighting
-
 ## Equipment Overview
 
 Below is a list of lighting equipment we use
