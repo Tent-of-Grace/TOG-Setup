@@ -1,5 +1,5 @@
 ---
-description: Storage bags and boxes
+Storage bags and boxes
 ---
 
 # 📦 Storage
