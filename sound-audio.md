@@ -39,24 +39,3 @@ Below is a list of the audio equipment we use.&#x20;
 | Mic Stand           | MicS-1/C     | Church           |
 | Mic Stand           | MicS-2/C     | Church           |
 | Mic Holder          | MH/Bx-2      | Bx-2             |
-
-## Connection Pictures
-
-Below are the pictures that help in identifying where the different equipments mentioned above are placed and connected.
-
-> _Add a photo of the back of the mixer showing all connections here._
-
-##### Channel Assignments
-
-| Channel | Source | Notes |
-| ------- | ------ | ----- |
-| 1       |        |       |
-| 2       |        |       |
-| 3       |        |       |
-| 4       |        |       |
-| 5       |        |       |
-| 6       |        |       |
-| 7       |        |       |
-| 8       |        |       |
-
-> _Update this table whenever the channel layout changes._
