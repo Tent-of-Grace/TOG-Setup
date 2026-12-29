@@ -1,5 +1,5 @@
 ---
-description: Team contacts, schedules, and general procedures
+Team contacts, schedules, and general procedures
 ---
 
 # 📋 General Info
