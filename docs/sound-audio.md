@@ -1,9 +1,3 @@
----
-Mixer, speakers, monitors, microphones, and others.
----
-
-# 🎙️ Sound / Audio
-
 ## Equipment Overview
 
 Below is a list of the audio equipment we use.&#x20;
