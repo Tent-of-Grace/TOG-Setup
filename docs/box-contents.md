@@ -21,7 +21,8 @@
 | TRS Cable - Stereo               | TRS-1/Bx-2   | Sound    |
 | TRS Cable - Stereo               | TRS-2/Bx-2   | Sound    |
 | TRS Cable - Stereo               | TRS-3/Bx-2   | Sound    |
-| TRS Cable - Mono                 | TRM-3/Bx-2   | Sound    |
+| TRS Cable - Mono                 | TRM-1/Bx-2   | Sound    |
+| TRS Cable - Mono                 | TRM-2/Bx-2   | Sound    |
 | Mic Holder                       | MH/Bx-2      | Sound    |
 | Box - Mic Receiver Cables (BxMC) | BxMC/Bx-2    | Storage  |
 
