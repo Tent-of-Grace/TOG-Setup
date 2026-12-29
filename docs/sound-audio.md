@@ -1,5 +1,5 @@
 ---
-description: Mixer, speakers, monitors, microphones, and others.
+Mixer, speakers, monitors, microphones, and others.
 ---
 
 # 🎙️ Sound / Audio
