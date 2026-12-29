@@ -1,11 +1,3 @@
----
-Complete listing of what goes in each storage box
----
-
-# 📦 Box Contents
-
-This page lists the contents of each labelled box, compiled from all equipment pages.
-
 ## Bx-1 — Box Extra Large (Church Hall)
 
 | Item                        | Label       | Category |
