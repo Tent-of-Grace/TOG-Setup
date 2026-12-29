@@ -27,7 +27,8 @@ Below is a list of the audio equipment we use.&#x20;
 | TRS Cable - Stereo  | TRS-1/Bx-2   | Bx-2             |
 | TRS Cable - Stereo  | TRS-2/Bx-2   | Bx-2             |
 | TRS Cable - Stereo  | TRS-3/Bx-2   | Bx-2             |
-| TRS Cable - Mono    | TRM-3/Bx-2   | Bx-2             |
+| TRS Cable - Mono    | TRM-1/Bx-2   | Bx-2             |
+| TRS Cable - Mono    | TRM-2/Bx-2   | Bx-2             |
 | Speaker Power Cable | SPC-1/Bx-3   | Bx-3             |
 | Speaker Power Cable | SPC-2/Bx-3   | Bx-3             |
 | Mic Stand           | MicS-1/C     | Church           |
