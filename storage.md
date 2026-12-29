@@ -22,7 +22,7 @@ Below is a list of storage options we have
 | Box - PAR Light           | BxPL-1      | Church Hall |
 | Box - PAR Light           | BxPL-2      | Church Hall |
 | Box - Modem               | BxM         | Bx-5        |
-| Bag - Laptop              | BgL         | Pastor      |
+| Bag - Laptop              | BgL         | Bx-6      |
 | Bag - PAR Light Stands    | BgLS        | Church Hall |
 | Bag - Banner              | BgB-1       | Church Hall |
 | Bag - Banner              | BgB-2       | Church Hall |
