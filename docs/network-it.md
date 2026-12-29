@@ -1,3 +1,5 @@
+## Equipment Overview
+
 This section covers networking and IT infrastructure.
 
 | Equipment         | Label    | Storage |
