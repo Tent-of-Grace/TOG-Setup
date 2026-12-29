@@ -69,7 +69,7 @@ All unused items are in this box
 | Modem                      | MM/Bx-5   | Network/IT |
 | Box - Modem (BxM)          | BxM       | Storage    |
 
-## Bx-6 — Box Extra Large (Church Hall) ⚠️ Not bought yet
+## Bx-6 — Box Extra Large (Church Hall)
 
 | Item                      | Label     | Category  |
 | ------------------------- | --------- | --------- |
