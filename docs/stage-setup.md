@@ -1,9 +1,3 @@
----
-Banners and extension cables
----
-
-# 🎸 Stage Setup
-
 ## Equipment Overview
 
 Below is a list of stage and periphery setup equipments we use
