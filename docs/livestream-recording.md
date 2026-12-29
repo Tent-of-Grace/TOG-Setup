@@ -1,9 +1,3 @@
----
-Cameras, tripods, HDMI and Ethernet cables
----
-
-# 📹 Recording / Livestream
-
 ## Equipment Overview
 
 Below is a list of the recording and livestream equipment we use.&#x20;
