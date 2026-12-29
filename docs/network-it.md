@@ -1,5 +1,5 @@
 ---
-description: Wi-Fi, networking gear, and troubleshooting
+Wi-Fi, networking gear, and troubleshooting
 ---
 
 # 🌐 Network / IT
