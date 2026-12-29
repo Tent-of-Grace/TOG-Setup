@@ -5,8 +5,8 @@
 | Mixer                       | Mix/Bx-1    | Sound    |
 | Colored Light - Blue        | CLB-1/Bx-1  | Lighting |
 | Colored Light - Blue        | CLB-2/Bx-1  | Lighting |
-| Colored Light - Pink        | CLP-3/Bx-1  | Lighting |
-| Colored Light - Pink        | CLP-4/Bx-1  | Lighting |
+| Colored Light - Pink        | CLP-1/Bx-1  | Lighting |
+| Colored Light - Pink        | CLP-2/Bx-1  | Lighting |
 | Box - Mic Receiver (BxMR-1) | BxMR-1/Bx-1 | Storage  |
 | Box - Mic Receiver (BxMR-2) | BxMR-2/Bx-1 | Storage  |
 
