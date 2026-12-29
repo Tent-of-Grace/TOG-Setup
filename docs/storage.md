@@ -1,9 +1,3 @@
----
-Storage bags and boxes
----
-
-# 📦 Storage
-
 ## Equipment Overview
 
 Below is a list of storage options we have
