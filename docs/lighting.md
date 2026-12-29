@@ -1,5 +1,5 @@
 ---
-description: Stage lighting and light stands
+Stage lighting and light stands
 ---
 
 # 💡 Lighting
