@@ -1,5 +1,5 @@
 ---
-description: Cameras, tripods, HDMI and Ethernet cables
+Cameras, tripods, HDMI and Ethernet cables
 ---
 
 # 📹 Recording / Livestream
