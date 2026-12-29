@@ -1,5 +1,5 @@
 ---
-description: Banners and extension cables
+Banners and extension cables
 ---
 
 # 🎸 Stage Setup
